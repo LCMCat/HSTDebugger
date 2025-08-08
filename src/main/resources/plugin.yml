@@ -1,0 +1,4 @@
+name: HSTDebugger
+version: '1.0-SNAPSHOT'
+main: tech.ccat.hstdebugger.HSTDebugger
+api-version: '1.20'
